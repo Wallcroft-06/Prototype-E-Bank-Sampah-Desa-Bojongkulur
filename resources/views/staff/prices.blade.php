@@ -1,0 +1,5 @@
+@extends('layout')
+@section('content')
+<h1>Master harga sampah</h1>@foreach($items as $j)<div class="card"><form method="post" class="grid">@csrf<input type="hidden" name="id" value="{{ $j->id }}"><div><b>{{ $j->nama }}</b><p class="muted">{{ $j->kategori }}</p></div><div><label>Harga/kg</label><input type="number" name="harga_kg" value="{{ $j->harga_kg }}" min="0" max="1000000"></div><div><label>Poin/kg</label><input type="number" name="poin_kg" value="{{ $j->poin_kg }}" min="0" max="1000000"></div><input type="hidden" name="kategori" value="{{ $j->kategori }}"><button>Simpan</button></form></div>@endforeach
+<div class="card"><h2>Tambah jenis</h2><form method="post">@csrf<label>Nama</label><input name="nama" maxlength="40" required><label>Kategori</label><select name="kategori"><option value="anorganik">Anorganik</option><option value="residu">Residu</option></select><label>Harga/kg</label><input name="harga_kg" type="number" min="0" required><label>Poin/kg</label><input name="poin_kg" type="number" min="0" required><button>Tambah</button></form></div>
+@endsection

@@ -1,0 +1,10 @@
+{
+  "name": "e-Bank Sampah Desa Bojongkulur",
+  "short_name": "Bank Sampah",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#256b3b",
+  "icons": [{"src": "/assets/logo.png", "sizes": "any", "type": "image/png"}]
+}
