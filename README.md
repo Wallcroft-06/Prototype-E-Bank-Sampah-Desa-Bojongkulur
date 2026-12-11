@@ -2,10 +2,7 @@
 
 > **Ubah sampah terpilah jadi tabungan warga — cepat, transparan, dan siap pakai di desktop maupun HP.**
 
-[https://img.shields.io/badge/Laravel-12-FF2D20?style=flat-square&logo=laravel&logoColor=white]
-[https://img.shields.io/badge/PHP-8.2+-777BB4?style=flat-square&logo=php&logoColor=white]
-[https://img.shields.io/badge/Database-MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white]
-[https://img.shields.io/badge/Mobile-PWA_Ready-256B3B?style=flat-square]
+**Tech Stack:** `Laravel 12` · `PHP 8.2+` · `MySQL 8` · `PWA Ready`
 
 **e-Bank Sampah Desa Bojongkulur** adalah aplikasi web & PWA berbasis Laravel untuk mendigitalisasi pencatatan setoran sampah, saldo tabungan, poin lingkungan, penarikan dana, penjadwalan jemput sampah, hingga laporan resmi bulanan tingkat desa dan RW.
 
